@@ -1,3 +1,10 @@
+# [5.35.0](https://github.com/confusedbuffalo/phone-report/compare/v5.34.6...v5.35.0) (2026-11-30)
+
+
+### Features
+
+* add Albania ([#637](https://github.com/confusedbuffalo/phone-report/issues/637)) ([330abb9](https://github.com/confusedbuffalo/phone-report/commit/330abb91d7e76c403e87df21112c8e498d40c44a))
+
 ## [5.34.6](https://github.com/confusedbuffalo/phone-report/compare/v5.34.5...v5.34.6) (2026-10-09)
 
 
