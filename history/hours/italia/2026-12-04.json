@@ -1,0 +1,202 @@
+{
+  "name": "Italia",
+  "slug": "italia",
+  "locale": "it-IT",
+  "timestamp": "2026-12-04T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "Centro": [
+      {
+        "name": "Lazio",
+        "divisionSlug": "centro",
+        "slug": "lazio",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 63,
+        "autoFixableCount": 0,
+        "totalCount": 9326
+      },
+      {
+        "name": "Toscana",
+        "divisionSlug": "centro",
+        "slug": "toscana",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 94,
+        "autoFixableCount": 2,
+        "totalCount": 9388
+      },
+      {
+        "name": "Umbria",
+        "divisionSlug": "centro",
+        "slug": "umbria",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 13,
+        "autoFixableCount": 0,
+        "totalCount": 1304
+      },
+      {
+        "name": "Marche",
+        "divisionSlug": "centro",
+        "slug": "marche",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 9,
+        "autoFixableCount": 2,
+        "totalCount": 4149
+      }
+    ],
+    "Isole": [
+      {
+        "name": "Sicilia",
+        "divisionSlug": "isole",
+        "slug": "sicilia",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 9,
+        "autoFixableCount": 1,
+        "totalCount": 7711
+      },
+      {
+        "name": "Sardigna/Sardegna",
+        "divisionSlug": "isole",
+        "slug": "sardigna-sardegna",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 18,
+        "autoFixableCount": 10,
+        "totalCount": 3470
+      }
+    ],
+    "Nord-Est": [
+      {
+        "name": "Emilia-Romagna",
+        "divisionSlug": "nord-est",
+        "slug": "emilia-romagna",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 23,
+        "autoFixableCount": 2,
+        "totalCount": 8998
+      },
+      {
+        "name": "Veneto",
+        "divisionSlug": "nord-est",
+        "slug": "veneto",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 52,
+        "autoFixableCount": 1,
+        "totalCount": 12837
+      },
+      {
+        "name": "Trentino-Alto Adige/Südtirol",
+        "divisionSlug": "nord-est",
+        "slug": "trentino-alto-adige-südtirol",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 158,
+        "autoFixableCount": 2,
+        "totalCount": 8184
+      },
+      {
+        "name": "Friuli-Venezia Giulia",
+        "divisionSlug": "nord-est",
+        "slug": "friuli-venezia-giulia",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 19,
+        "autoFixableCount": 0,
+        "totalCount": 5640
+      }
+    ],
+    "Nord-Ovest": [
+      {
+        "name": "Piemonte",
+        "divisionSlug": "nord-ovest",
+        "slug": "piemonte",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 96,
+        "autoFixableCount": 0,
+        "totalCount": 11087
+      },
+      {
+        "name": "Lombardia",
+        "divisionSlug": "nord-ovest",
+        "slug": "lombardia",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 161,
+        "autoFixableCount": 7,
+        "totalCount": 25265
+      },
+      {
+        "name": "Valle d'Aosta / Vallée d'Aoste",
+        "divisionSlug": "nord-ovest",
+        "slug": "valle-d-aosta-vallée-d-aoste",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 7,
+        "autoFixableCount": 4,
+        "totalCount": 511
+      },
+      {
+        "name": "Liguria",
+        "divisionSlug": "nord-ovest",
+        "slug": "liguria",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 20,
+        "autoFixableCount": 2,
+        "totalCount": 4600
+      }
+    ],
+    "Sud": [
+      {
+        "name": "Puglia",
+        "divisionSlug": "sud",
+        "slug": "puglia",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 47,
+        "autoFixableCount": 13,
+        "totalCount": 4606
+      },
+      {
+        "name": "Basilicata",
+        "divisionSlug": "sud",
+        "slug": "basilicata",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 9,
+        "autoFixableCount": 5,
+        "totalCount": 503
+      },
+      {
+        "name": "Campania",
+        "divisionSlug": "sud",
+        "slug": "campania",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 28,
+        "autoFixableCount": 0,
+        "totalCount": 4103
+      },
+      {
+        "name": "Molise",
+        "divisionSlug": "sud",
+        "slug": "molise",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 11,
+        "autoFixableCount": 0,
+        "totalCount": 317
+      },
+      {
+        "name": "Abruzzo",
+        "divisionSlug": "sud",
+        "slug": "abruzzo",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 99,
+        "autoFixableCount": 1,
+        "totalCount": 5510
+      },
+      {
+        "name": "Calabria",
+        "divisionSlug": "sud",
+        "slug": "calabria",
+        "timestamp": "2026-12-04T00:00:00.000Z",
+        "invalidCount": 39,
+        "autoFixableCount": 0,
+        "totalCount": 1192
+      }
+    ]
+  },
+  "invalidCount": 975,
+  "autoFixableCount": 52,
+  "totalCount": 128701,
+  "safeEditCount": 0
+}
