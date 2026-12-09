@@ -1,0 +1,104 @@
+{
+  "name": "Česko",
+  "slug": "česko",
+  "locale": "en",
+  "timestamp": "2026-12-09T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "Česko": [
+      {
+        "name": "Jihovýchod",
+        "divisionSlug": "česko",
+        "slug": "jihovýchod",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 417,
+        "autoFixableCount": 376,
+        "foreignCount": 15,
+        "safeEditCount": 312,
+        "totalCount": 7317
+      },
+      {
+        "name": "Jihozápad",
+        "divisionSlug": "česko",
+        "slug": "jihozápad",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 39,
+        "autoFixableCount": 14,
+        "foreignCount": 4,
+        "safeEditCount": 14,
+        "totalCount": 4937
+      },
+      {
+        "name": "Moravskoslezsko",
+        "divisionSlug": "česko",
+        "slug": "moravskoslezsko",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 12,
+        "autoFixableCount": 3,
+        "foreignCount": 3,
+        "safeEditCount": 3,
+        "totalCount": 2485
+      },
+      {
+        "name": "Praha",
+        "divisionSlug": "česko",
+        "slug": "praha",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 81,
+        "autoFixableCount": 30,
+        "foreignCount": 8,
+        "safeEditCount": 25,
+        "totalCount": 7186
+      },
+      {
+        "name": "Severovýchod",
+        "divisionSlug": "česko",
+        "slug": "severovýchod",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 68,
+        "autoFixableCount": 13,
+        "foreignCount": 7,
+        "safeEditCount": 12,
+        "totalCount": 5090
+      },
+      {
+        "name": "Severozápad",
+        "divisionSlug": "česko",
+        "slug": "severozápad",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 160,
+        "autoFixableCount": 118,
+        "foreignCount": 5,
+        "safeEditCount": 89,
+        "totalCount": 2781
+      },
+      {
+        "name": "Střední Čechy",
+        "divisionSlug": "česko",
+        "slug": "střední-čechy",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 245,
+        "autoFixableCount": 218,
+        "foreignCount": 2,
+        "safeEditCount": 176,
+        "totalCount": 3919
+      },
+      {
+        "name": "Střední Morava",
+        "divisionSlug": "česko",
+        "slug": "střední-morava",
+        "timestamp": "2026-12-09T00:00:00.000Z",
+        "invalidCount": 272,
+        "autoFixableCount": 252,
+        "foreignCount": 5,
+        "safeEditCount": 195,
+        "totalCount": 3639
+      }
+    ]
+  },
+  "invalidCount": 1294,
+  "autoFixableCount": 1024,
+  "foreignCount": 49,
+  "safeEditCount": 826,
+  "totalCount": 37354,
+  "botEnabled": false
+}
