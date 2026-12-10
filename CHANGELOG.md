@@ -1,3 +1,9 @@
+## [5.35.1](https://github.com/confusedbuffalo/phone-report/compare/v5.35.0...v5.35.1) (2026-12-10)
+
+### Bug Fixes
+
+* don't allow blank inputs to be saved [#640](https://github.com/confusedbuffalo/phone-report/issues/640) ([77ceaa4](https://github.com/confusedbuffalo/phone-report/commit/77ceaa41788af14be7b6e84a656d200222e1a3f7))
+
 # [5.35.0](https://github.com/confusedbuffalo/phone-report/compare/v5.34.6...v5.35.0) (2026-11-30)
 
 
