@@ -86,7 +86,7 @@ export function getItemWithIndex(osmType, osmId, filterType) {
  */
 
 function validateInput(inputValue, tag, originalValue, item) {
-    if (!inputValue || inputValue.length > 255 || inputValue === originalValue) return false;
+    if ( !inputValue || inputValue.trim().length === 0 || inputValue.length > 255 || inputValue === originalValue) return false;
     if (reportType === 'hours') {
         try {
             const oh = new window.opening_hours(inputValue, item.nominatimObject, { tag_key: tag });
