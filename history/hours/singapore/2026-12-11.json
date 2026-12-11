@@ -1,0 +1,59 @@
+{
+  "name": "Singapore",
+  "slug": "singapore",
+  "locale": "en",
+  "timestamp": "2026-12-09T00:30:03.000Z",
+  "groupedDivisionStats": {
+    "Singapore": [
+      {
+        "name": "Central",
+        "divisionSlug": "singapore",
+        "slug": "central",
+        "timestamp": "2026-12-09T00:30:03.000Z",
+        "invalidCount": 15,
+        "autoFixableCount": 3,
+        "totalCount": 2704
+      },
+      {
+        "name": "Northeast",
+        "divisionSlug": "singapore",
+        "slug": "northeast",
+        "timestamp": "2026-12-09T00:30:03.000Z",
+        "invalidCount": 5,
+        "autoFixableCount": 0,
+        "totalCount": 827
+      },
+      {
+        "name": "Northwest",
+        "divisionSlug": "singapore",
+        "slug": "northwest",
+        "timestamp": "2026-12-09T00:30:03.000Z",
+        "invalidCount": 1,
+        "autoFixableCount": 0,
+        "totalCount": 485
+      },
+      {
+        "name": "Southeast",
+        "divisionSlug": "singapore",
+        "slug": "southeast",
+        "timestamp": "2026-12-09T00:30:03.000Z",
+        "invalidCount": 4,
+        "autoFixableCount": 0,
+        "totalCount": 492
+      },
+      {
+        "name": "Southwest",
+        "divisionSlug": "singapore",
+        "slug": "southwest",
+        "timestamp": "2026-12-09T00:30:03.000Z",
+        "invalidCount": 15,
+        "autoFixableCount": 0,
+        "totalCount": 734
+      }
+    ]
+  },
+  "invalidCount": 40,
+  "autoFixableCount": 3,
+  "totalCount": 5242,
+  "safeEditCount": 0
+}
