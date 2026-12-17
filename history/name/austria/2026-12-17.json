@@ -1,0 +1,96 @@
+{
+  "name": "Austria",
+  "slug": "austria",
+  "locale": "de-DE",
+  "timestamp": "2026-12-17T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "Austria": [
+      {
+        "name": "Burgenland",
+        "divisionSlug": "austria",
+        "slug": "burgenland",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 627,
+        "missingNamesCount": 26,
+        "totalCount": 979
+      },
+      {
+        "name": "Kärnten",
+        "divisionSlug": "austria",
+        "slug": "kärnten",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 1048,
+        "missingNamesCount": 51,
+        "totalCount": 1525
+      },
+      {
+        "name": "Niederösterreich",
+        "divisionSlug": "austria",
+        "slug": "niederösterreich",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 598,
+        "missingNamesCount": 40,
+        "totalCount": 1048
+      },
+      {
+        "name": "Oberösterreich",
+        "divisionSlug": "austria",
+        "slug": "oberösterreich",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 667,
+        "missingNamesCount": 82,
+        "totalCount": 945
+      },
+      {
+        "name": "Salzburg",
+        "divisionSlug": "austria",
+        "slug": "salzburg",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 424,
+        "missingNamesCount": 9,
+        "totalCount": 616
+      },
+      {
+        "name": "Steiermark",
+        "divisionSlug": "austria",
+        "slug": "steiermark",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 448,
+        "missingNamesCount": 28,
+        "totalCount": 675
+      },
+      {
+        "name": "Tirol",
+        "divisionSlug": "austria",
+        "slug": "tirol",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 594,
+        "missingNamesCount": 26,
+        "totalCount": 1495
+      },
+      {
+        "name": "Vorarlberg",
+        "divisionSlug": "austria",
+        "slug": "vorarlberg",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 63,
+        "missingNamesCount": 1,
+        "totalCount": 412
+      },
+      {
+        "name": "Wien",
+        "divisionSlug": "austria",
+        "slug": "wien",
+        "timestamp": "2026-12-17T00:00:00.000Z",
+        "invalidCount": 1250,
+        "missingNamesCount": 5,
+        "totalCount": 1675
+      }
+    ]
+  },
+  "invalidCount": 5719,
+  "missingNamesCount": 268,
+  "totalCount": 9370,
+  "autoFixableCount": 0,
+  "safeEditCount": 0
+}
