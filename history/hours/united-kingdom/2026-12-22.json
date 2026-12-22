@@ -1,0 +1,128 @@
+{
+  "name": "United Kingdom",
+  "slug": "united-kingdom",
+  "locale": "en-GB",
+  "timestamp": "2026-12-22T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "England": [
+      {
+        "name": "East Midlands",
+        "divisionSlug": "england",
+        "slug": "east-midlands",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 41,
+        "autoFixableCount": 0,
+        "totalCount": 11960
+      },
+      {
+        "name": "East of England",
+        "divisionSlug": "england",
+        "slug": "east-of-england",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 83,
+        "autoFixableCount": 0,
+        "totalCount": 21556
+      },
+      {
+        "name": "Greater London",
+        "divisionSlug": "england",
+        "slug": "greater-london",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 76,
+        "autoFixableCount": 1,
+        "totalCount": 27490
+      },
+      {
+        "name": "North East England",
+        "divisionSlug": "england",
+        "slug": "north-east-england",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 8,
+        "autoFixableCount": 1,
+        "totalCount": 5362
+      },
+      {
+        "name": "North West England",
+        "divisionSlug": "england",
+        "slug": "north-west-england",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 47,
+        "autoFixableCount": 0,
+        "totalCount": 17768
+      },
+      {
+        "name": "South East England",
+        "divisionSlug": "england",
+        "slug": "south-east-england",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 185,
+        "autoFixableCount": 0,
+        "totalCount": 35096
+      },
+      {
+        "name": "South West England",
+        "divisionSlug": "england",
+        "slug": "south-west-england",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 108,
+        "autoFixableCount": 0,
+        "totalCount": 25643
+      },
+      {
+        "name": "West Midlands",
+        "divisionSlug": "england",
+        "slug": "west-midlands",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 52,
+        "autoFixableCount": 0,
+        "totalCount": 12607
+      },
+      {
+        "name": "Yorkshire and the Humber",
+        "divisionSlug": "england",
+        "slug": "yorkshire-and-the-humber",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 186,
+        "autoFixableCount": 0,
+        "totalCount": 16218
+      }
+    ],
+    "Northern Ireland": [
+      {
+        "name": "Northern Ireland",
+        "divisionSlug": "northern-ireland",
+        "slug": "northern-ireland",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 15,
+        "autoFixableCount": 1,
+        "totalCount": 2536
+      }
+    ],
+    "Scotland": [
+      {
+        "name": "Scotland",
+        "divisionSlug": "scotland",
+        "slug": "scotland",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 94,
+        "autoFixableCount": 0,
+        "totalCount": 20845
+      }
+    ],
+    "Wales": [
+      {
+        "name": "Wales",
+        "divisionSlug": "wales",
+        "slug": "wales",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 27,
+        "autoFixableCount": 0,
+        "totalCount": 12116
+      }
+    ]
+  },
+  "invalidCount": 922,
+  "autoFixableCount": 3,
+  "totalCount": 209197,
+  "safeEditCount": 0
+}

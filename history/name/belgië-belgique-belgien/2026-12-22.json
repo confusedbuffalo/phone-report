@@ -1,0 +1,42 @@
+{
+  "name": "België / Belgique / Belgien",
+  "slug": "belgië-belgique-belgien",
+  "locale": "en",
+  "timestamp": "2026-12-22T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "België / Belgique / Belgien": [
+      {
+        "name": "Vlaanderen",
+        "divisionSlug": "belgië-belgique-belgien",
+        "slug": "vlaanderen",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 5172,
+        "missingNamesCount": 66,
+        "totalCount": 12159
+      },
+      {
+        "name": "Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest",
+        "divisionSlug": "belgië-belgique-belgien",
+        "slug": "région-de-bruxelles-capitale-brussels-hoofdstedelijk-gewest",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 834,
+        "missingNamesCount": 0,
+        "totalCount": 27646
+      },
+      {
+        "name": "Wallonie",
+        "divisionSlug": "belgië-belgique-belgien",
+        "slug": "wallonie",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 3143,
+        "missingNamesCount": 97,
+        "totalCount": 10761
+      }
+    ]
+  },
+  "invalidCount": 9149,
+  "missingNamesCount": 163,
+  "totalCount": 50566,
+  "autoFixableCount": 0,
+  "safeEditCount": 0
+}

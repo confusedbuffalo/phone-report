@@ -1,0 +1,425 @@
+{
+  "name": "France",
+  "slug": "france",
+  "locale": "fr-FR",
+  "timestamp": "2026-12-22T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "Auvergne-Rhône-Alpes": [
+      {
+        "name": "Auvergne-Rhône-Alpes",
+        "divisionSlug": "auvergne-rhône-alpes",
+        "slug": "auvergne-rhône-alpes",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 8,
+        "autoFixableCount": 5,
+        "foreignCount": 48,
+        "safeEditCount": 4,
+        "totalCount": 70081
+      }
+    ],
+    "Bourgogne – Franche-Comté": [
+      {
+        "name": "Bourgogne – Franche-Comté",
+        "divisionSlug": "bourgogne-franche-comté",
+        "slug": "bourgogne-franche-comté",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 45,
+        "autoFixableCount": 38,
+        "foreignCount": 2,
+        "safeEditCount": 28,
+        "totalCount": 28830
+      }
+    ],
+    "Bretagne": [
+      {
+        "name": "Côtes-d'Armor",
+        "divisionSlug": "bretagne",
+        "slug": "côtes-d-armor",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 3,
+        "autoFixableCount": 3,
+        "foreignCount": 0,
+        "safeEditCount": 3,
+        "totalCount": 4978
+      },
+      {
+        "name": "Ille-et-Vilaine",
+        "divisionSlug": "bretagne",
+        "slug": "ille-et-vilaine",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 4,
+        "autoFixableCount": 3,
+        "foreignCount": 0,
+        "safeEditCount": 2,
+        "totalCount": 10506
+      },
+      {
+        "name": "Finistère",
+        "divisionSlug": "bretagne",
+        "slug": "finistère",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 21,
+        "autoFixableCount": 19,
+        "foreignCount": 0,
+        "safeEditCount": 17,
+        "totalCount": 8184
+      },
+      {
+        "name": "Morbihan",
+        "divisionSlug": "bretagne",
+        "slug": "morbihan",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 9,
+        "autoFixableCount": 9,
+        "foreignCount": 0,
+        "safeEditCount": 8,
+        "totalCount": 6239
+      }
+    ],
+    "Centre-Val de Loire": [
+      {
+        "name": "Centre-Val de Loire",
+        "divisionSlug": "centre-val-de-loire",
+        "slug": "centre-val-de-loire",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 9,
+        "autoFixableCount": 7,
+        "foreignCount": 2,
+        "safeEditCount": 5,
+        "totalCount": 24135
+      }
+    ],
+    "Corse": [
+      {
+        "name": "Corse",
+        "divisionSlug": "corse",
+        "slug": "corse",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 20,
+        "autoFixableCount": 20,
+        "foreignCount": 3,
+        "safeEditCount": 18,
+        "totalCount": 2945
+      }
+    ],
+    "Grand Est": [
+      {
+        "name": "Grand Est",
+        "divisionSlug": "grand-est",
+        "slug": "grand-est",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 23,
+        "autoFixableCount": 17,
+        "foreignCount": 24,
+        "safeEditCount": 14,
+        "totalCount": 43886
+      }
+    ],
+    "Hauts-de-France": [
+      {
+        "name": "Hauts-de-France",
+        "divisionSlug": "hauts-de-france",
+        "slug": "hauts-de-france",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 61,
+        "autoFixableCount": 56,
+        "foreignCount": 5,
+        "safeEditCount": 48,
+        "totalCount": 41723
+      }
+    ],
+    "Ile-de-France": [
+      {
+        "name": "Ile-de-France",
+        "divisionSlug": "ile-de-france",
+        "slug": "ile-de-france",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 6,
+        "autoFixableCount": 6,
+        "foreignCount": 7,
+        "safeEditCount": 5,
+        "totalCount": 71514
+      }
+    ],
+    "Normandie": [
+      {
+        "name": "Normandie",
+        "divisionSlug": "normandie",
+        "slug": "normandie",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 42,
+        "autoFixableCount": 40,
+        "foreignCount": 2,
+        "safeEditCount": 33,
+        "totalCount": 31965
+      }
+    ],
+    "Nouvelle-Aquitaine": [
+      {
+        "name": "Nouvelle-Aquitaine",
+        "divisionSlug": "nouvelle-aquitaine",
+        "slug": "nouvelle-aquitaine",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 28,
+        "autoFixableCount": 23,
+        "foreignCount": 47,
+        "safeEditCount": 16,
+        "totalCount": 63013
+      }
+    ],
+    "Occitania": [
+      {
+        "name": "Occitania",
+        "divisionSlug": "occitania",
+        "slug": "occitania",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 67,
+        "autoFixableCount": 64,
+        "foreignCount": 8,
+        "safeEditCount": 63,
+        "totalCount": 54547
+      }
+    ],
+    "Pays de la Loire": [
+      {
+        "name": "Loire-Atlantique: Nantes",
+        "divisionSlug": "pays-de-la-loire",
+        "slug": "loire-atlantique-nantes",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 4,
+        "autoFixableCount": 4,
+        "foreignCount": 0,
+        "safeEditCount": 3,
+        "totalCount": 8231
+      },
+      {
+        "name": "Loire-Atlantique: Saint-Nazaire",
+        "divisionSlug": "pays-de-la-loire",
+        "slug": "loire-atlantique-saint-nazaire",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 13,
+        "autoFixableCount": 12,
+        "foreignCount": 1,
+        "safeEditCount": 11,
+        "totalCount": 2713
+      },
+      {
+        "name": "Loire-Atlantique: Châteaubriant-Ancenis",
+        "divisionSlug": "pays-de-la-loire",
+        "slug": "loire-atlantique-châteaubriant-ancenis",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 0,
+        "autoFixableCount": 0,
+        "foreignCount": 0,
+        "safeEditCount": 0,
+        "totalCount": 1971
+      },
+      {
+        "name": "Maine-et-Loire",
+        "divisionSlug": "pays-de-la-loire",
+        "slug": "maine-et-loire",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 5,
+        "autoFixableCount": 5,
+        "foreignCount": 1,
+        "safeEditCount": 5,
+        "totalCount": 4945
+      },
+      {
+        "name": "Mayenne",
+        "divisionSlug": "pays-de-la-loire",
+        "slug": "mayenne",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 0,
+        "autoFixableCount": 0,
+        "foreignCount": 0,
+        "safeEditCount": 0,
+        "totalCount": 2074
+      },
+      {
+        "name": "Vendée",
+        "divisionSlug": "pays-de-la-loire",
+        "slug": "vendée",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 1,
+        "autoFixableCount": 1,
+        "foreignCount": 0,
+        "safeEditCount": 1,
+        "totalCount": 5117
+      },
+      {
+        "name": "Sarthe",
+        "divisionSlug": "pays-de-la-loire",
+        "slug": "sarthe",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 3,
+        "autoFixableCount": 3,
+        "foreignCount": 0,
+        "safeEditCount": 1,
+        "totalCount": 4750
+      }
+    ],
+    "Provence-Alpes-Côte d'Azur": [
+      {
+        "name": "Provence-Alpes-Côte d'Azur",
+        "divisionSlug": "provence-alpes-côte-d-azur",
+        "slug": "provence-alpes-côte-d-azur",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 30,
+        "autoFixableCount": 29,
+        "foreignCount": 11,
+        "safeEditCount": 25,
+        "totalCount": 34995
+      }
+    ],
+    "Guadeloupe": [
+      {
+        "name": "Guadeloupe",
+        "divisionSlug": "guadeloupe",
+        "slug": "guadeloupe",
+        "timestamp": "2026-12-21T23:24:23.000Z",
+        "invalidCount": 20,
+        "autoFixableCount": 1,
+        "foreignCount": 33,
+        "safeEditCount": 0,
+        "totalCount": 1815
+      }
+    ],
+    "Guyane": [
+      {
+        "name": "Guyane",
+        "divisionSlug": "guyane",
+        "slug": "guyane",
+        "timestamp": "2026-12-21T23:24:01.000Z",
+        "invalidCount": 18,
+        "autoFixableCount": 1,
+        "foreignCount": 18,
+        "safeEditCount": 0,
+        "totalCount": 1821
+      }
+    ],
+    "La Réunion": [
+      {
+        "name": "La Réunion",
+        "divisionSlug": "la-réunion",
+        "slug": "la-réunion",
+        "timestamp": "2026-12-22T10:42:22.145Z",
+        "invalidCount": 36,
+        "autoFixableCount": 10,
+        "foreignCount": 24,
+        "safeEditCount": 5,
+        "totalCount": 3033
+      }
+    ],
+    "Martinique": [
+      {
+        "name": "Martinique",
+        "divisionSlug": "martinique",
+        "slug": "martinique",
+        "timestamp": "2026-12-21T23:24:15.000Z",
+        "invalidCount": 30,
+        "autoFixableCount": 2,
+        "foreignCount": 178,
+        "safeEditCount": 1,
+        "totalCount": 984
+      }
+    ],
+    "Mayotte": [
+      {
+        "name": "Mayotte",
+        "divisionSlug": "mayotte",
+        "slug": "mayotte",
+        "timestamp": "2026-12-22T10:42:15.407Z",
+        "invalidCount": 26,
+        "autoFixableCount": 3,
+        "foreignCount": 117,
+        "safeEditCount": 0,
+        "totalCount": 1418
+      }
+    ],
+    "Nouvelle-Calédonie": [
+      {
+        "name": "Nouvelle-Calédonie",
+        "divisionSlug": "nouvelle-calédonie",
+        "slug": "nouvelle-calédonie",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 13,
+        "autoFixableCount": 5,
+        "foreignCount": 4,
+        "safeEditCount": 5,
+        "totalCount": 1294
+      }
+    ],
+    "Polynésie française": [
+      {
+        "name": "Polynésie française",
+        "divisionSlug": "polynésie-française",
+        "slug": "polynésie-française",
+        "timestamp": "2026-12-22T00:00:00.000Z",
+        "invalidCount": 14,
+        "autoFixableCount": 1,
+        "foreignCount": 0,
+        "safeEditCount": 1,
+        "totalCount": 584
+      }
+    ],
+    "Saint-Barthélemy": [
+      {
+        "name": "Saint-Barthélemy",
+        "divisionSlug": "saint-barthélemy",
+        "slug": "saint-barthélemy",
+        "timestamp": "2026-12-22T07:46:09.000Z",
+        "invalidCount": 0,
+        "autoFixableCount": 0,
+        "foreignCount": 13,
+        "safeEditCount": 0,
+        "totalCount": 77
+      }
+    ],
+    "Saint-Martin": [
+      {
+        "name": "Saint-Martin",
+        "divisionSlug": "saint-martin",
+        "slug": "saint-martin",
+        "timestamp": "2026-12-22T07:46:10.000Z",
+        "invalidCount": 2,
+        "autoFixableCount": 0,
+        "foreignCount": 143,
+        "safeEditCount": 0,
+        "totalCount": 150
+      }
+    ],
+    "Saint-Pierre-et-Miquelon": [
+      {
+        "name": "Saint-Pierre-et-Miquelon",
+        "divisionSlug": "saint-pierre-et-miquelon",
+        "slug": "saint-pierre-et-miquelon",
+        "timestamp": "2026-12-22T09:35:37.000Z",
+        "invalidCount": 0,
+        "autoFixableCount": 0,
+        "foreignCount": 1,
+        "safeEditCount": 0,
+        "totalCount": 45
+      }
+    ],
+    "Wallis-et-Futuna": [
+      {
+        "name": "Wallis-et-Futuna",
+        "divisionSlug": "wallis-et-futuna",
+        "slug": "wallis-et-futuna",
+        "timestamp": "2026-12-20T09:51:44.188Z",
+        "invalidCount": 0,
+        "autoFixableCount": 0,
+        "foreignCount": 0,
+        "safeEditCount": 0,
+        "totalCount": 24
+      }
+    ]
+  },
+  "invalidCount": 561,
+  "autoFixableCount": 387,
+  "foreignCount": 692,
+  "safeEditCount": 322,
+  "totalCount": 538587,
+  "botEnabled": false
+}
