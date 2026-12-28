@@ -1,0 +1,323 @@
+{
+  "name": "Deutschland",
+  "slug": "deutschland",
+  "locale": "de-DE",
+  "timestamp": "2026-12-28T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "Baden-Württemberg": [
+      {
+        "name": "Regierungsbezirk Freiburg",
+        "divisionSlug": "baden-württemberg",
+        "slug": "regierungsbezirk-freiburg",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 53,
+        "autoFixableCount": 1,
+        "totalCount": 21659
+      },
+      {
+        "name": "Regierungsbezirk Karlsruhe",
+        "divisionSlug": "baden-württemberg",
+        "slug": "regierungsbezirk-karlsruhe",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 118,
+        "autoFixableCount": 1,
+        "totalCount": 31799
+      },
+      {
+        "name": "Regierungsbezirk Stuttgart",
+        "divisionSlug": "baden-württemberg",
+        "slug": "regierungsbezirk-stuttgart",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 73,
+        "autoFixableCount": 2,
+        "totalCount": 36883
+      },
+      {
+        "name": "Regierungsbezirk Tübingen",
+        "divisionSlug": "baden-württemberg",
+        "slug": "regierungsbezirk-tübingen",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 7,
+        "autoFixableCount": 0,
+        "totalCount": 19860
+      }
+    ],
+    "Bayern": [
+      {
+        "name": "Mittelfranken",
+        "divisionSlug": "bayern",
+        "slug": "mittelfranken",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 49,
+        "autoFixableCount": 0,
+        "totalCount": 17720
+      },
+      {
+        "name": "Niederbayern",
+        "divisionSlug": "bayern",
+        "slug": "niederbayern",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 11,
+        "autoFixableCount": 0,
+        "totalCount": 8623
+      },
+      {
+        "name": "Oberbayern",
+        "divisionSlug": "bayern",
+        "slug": "oberbayern",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 147,
+        "autoFixableCount": 11,
+        "totalCount": 49867
+      },
+      {
+        "name": "Oberfranken",
+        "divisionSlug": "bayern",
+        "slug": "oberfranken",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 18,
+        "autoFixableCount": 2,
+        "totalCount": 10169
+      },
+      {
+        "name": "Oberpfalz",
+        "divisionSlug": "bayern",
+        "slug": "oberpfalz",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 41,
+        "autoFixableCount": 2,
+        "totalCount": 8706
+      },
+      {
+        "name": "Schwaben",
+        "divisionSlug": "bayern",
+        "slug": "schwaben",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 8,
+        "autoFixableCount": 2,
+        "totalCount": 17538
+      },
+      {
+        "name": "Unterfranken",
+        "divisionSlug": "bayern",
+        "slug": "unterfranken",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 1,
+        "autoFixableCount": 0,
+        "totalCount": 12936
+      }
+    ],
+    "Berlin": [
+      {
+        "name": "Berlin",
+        "divisionSlug": "berlin",
+        "slug": "berlin",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 75,
+        "autoFixableCount": 0,
+        "totalCount": 39000
+      }
+    ],
+    "Brandenburg": [
+      {
+        "name": "Brandenburg",
+        "divisionSlug": "brandenburg",
+        "slug": "brandenburg",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 7,
+        "autoFixableCount": 1,
+        "totalCount": 22784
+      }
+    ],
+    "Bremen": [
+      {
+        "name": "Bremen",
+        "divisionSlug": "bremen",
+        "slug": "bremen",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 0,
+        "autoFixableCount": 0,
+        "totalCount": 7396
+      }
+    ],
+    "Hamburg": [
+      {
+        "name": "Hamburg",
+        "divisionSlug": "hamburg",
+        "slug": "hamburg",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 28,
+        "autoFixableCount": 0,
+        "totalCount": 21897
+      }
+    ],
+    "Hessen": [
+      {
+        "name": "Regierungsbezirk Darmstadt",
+        "divisionSlug": "hessen",
+        "slug": "regierungsbezirk-darmstadt",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 59,
+        "autoFixableCount": 1,
+        "totalCount": 37641
+      },
+      {
+        "name": "Regierungsbezirk Gießen",
+        "divisionSlug": "hessen",
+        "slug": "regierungsbezirk-gießen",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 9,
+        "autoFixableCount": 0,
+        "totalCount": 9522
+      },
+      {
+        "name": "Regierungsbezirk Kassel",
+        "divisionSlug": "hessen",
+        "slug": "regierungsbezirk-kassel",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 38,
+        "autoFixableCount": 0,
+        "totalCount": 11794
+      }
+    ],
+    "Mecklenburg-Vorpommern": [
+      {
+        "name": "Mecklenburg-Vorpommern",
+        "divisionSlug": "mecklenburg-vorpommern",
+        "slug": "mecklenburg-vorpommern",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 3,
+        "autoFixableCount": 0,
+        "totalCount": 18217
+      }
+    ],
+    "Niedersachsen": [
+      {
+        "name": "Niedersachsen",
+        "divisionSlug": "niedersachsen",
+        "slug": "niedersachsen",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 165,
+        "autoFixableCount": 1,
+        "totalCount": 76746
+      }
+    ],
+    "Nordrhein-Westfalen": [
+      {
+        "name": "Regierungsbezirk Arnsberg",
+        "divisionSlug": "nordrhein-westfalen",
+        "slug": "regierungsbezirk-arnsberg",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 31,
+        "autoFixableCount": 1,
+        "totalCount": 31276
+      },
+      {
+        "name": "Regierungsbezirk Detmold",
+        "divisionSlug": "nordrhein-westfalen",
+        "slug": "regierungsbezirk-detmold",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 36,
+        "autoFixableCount": 1,
+        "totalCount": 19848
+      },
+      {
+        "name": "Regierungsbezirk Düsseldorf",
+        "divisionSlug": "nordrhein-westfalen",
+        "slug": "regierungsbezirk-düsseldorf",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 155,
+        "autoFixableCount": 2,
+        "totalCount": 40658
+      },
+      {
+        "name": "Regierungsbezirk Köln",
+        "divisionSlug": "nordrhein-westfalen",
+        "slug": "regierungsbezirk-köln",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 43,
+        "autoFixableCount": 1,
+        "totalCount": 39426
+      },
+      {
+        "name": "Regierungsbezirk Münster",
+        "divisionSlug": "nordrhein-westfalen",
+        "slug": "regierungsbezirk-münster",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 36,
+        "autoFixableCount": 0,
+        "totalCount": 19198
+      }
+    ],
+    "Rheinland-Pfalz": [
+      {
+        "name": "Rheinland-Pfalz",
+        "divisionSlug": "rheinland-pfalz",
+        "slug": "rheinland-pfalz",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 85,
+        "autoFixableCount": 0,
+        "totalCount": 31872
+      }
+    ],
+    "Saarland": [
+      {
+        "name": "Saarland",
+        "divisionSlug": "saarland",
+        "slug": "saarland",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 0,
+        "autoFixableCount": 0,
+        "totalCount": 8608
+      }
+    ],
+    "Sachsen": [
+      {
+        "name": "Sachsen",
+        "divisionSlug": "sachsen",
+        "slug": "sachsen",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 12,
+        "autoFixableCount": 3,
+        "totalCount": 46700
+      }
+    ],
+    "Sachsen-Anhalt": [
+      {
+        "name": "Sachsen-Anhalt",
+        "divisionSlug": "sachsen-anhalt",
+        "slug": "sachsen-anhalt",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 18,
+        "autoFixableCount": 0,
+        "totalCount": 19556
+      }
+    ],
+    "Schleswig-Holstein": [
+      {
+        "name": "Schleswig-Holstein",
+        "divisionSlug": "schleswig-holstein",
+        "slug": "schleswig-holstein",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 79,
+        "autoFixableCount": 3,
+        "totalCount": 29239
+      }
+    ],
+    "Thüringen": [
+      {
+        "name": "Thüringen",
+        "divisionSlug": "thüringen",
+        "slug": "thüringen",
+        "timestamp": "2026-12-28T00:00:00.000Z",
+        "invalidCount": 6,
+        "autoFixableCount": 0,
+        "totalCount": 19736
+      }
+    ]
+  },
+  "invalidCount": 1411,
+  "autoFixableCount": 35,
+  "totalCount": 786874,
+  "safeEditCount": 0
+}
