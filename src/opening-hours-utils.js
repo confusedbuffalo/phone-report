@@ -48,7 +48,7 @@ export function createOpeningHours(hoursTagValue, tag, countryStateCode) {
         if (
             countryStateCode &&
             (errorText.includes('there are no holidays') ||
-                errorText.includes('school holiday not defined for the year'))
+                errorText.includes('school holiday data needed to evaluate'))
         ) {
             return createOpeningHours(hoursTagValue, tag, null);
         }
