@@ -1,3 +1,9 @@
+## [5.35.2](https://github.com/confusedbuffalo/phone-report/compare/v5.35.1...v5.35.2) (2026-12-31)
+
+### Bug Fixes
+
+* update opening_hours ([ea91d82](https://github.com/confusedbuffalo/phone-report/commit/ea91d82467b2909000efe149ed668fd1abd16a1e)), closes [#511](https://github.com/confusedbuffalo/phone-report/issues/511) [#647](https://github.com/confusedbuffalo/phone-report/issues/647)
+
 ## [5.35.1](https://github.com/confusedbuffalo/phone-report/compare/v5.35.0...v5.35.1) (2026-12-10)
 
 ### Bug Fixes
