@@ -1,0 +1,110 @@
+{
+  "name": "Slovensko",
+  "slug": "slovensko",
+  "locale": "en",
+  "timestamp": "2026-12-31T00:00:00.000Z",
+  "groupedDivisionStats": {
+    "Západné Slovensko": [
+      {
+        "name": "Nitriansky kraj",
+        "divisionSlug": "západné-slovensko",
+        "slug": "nitriansky-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 12,
+        "autoFixableCount": 4,
+        "foreignCount": 4,
+        "safeEditCount": 3,
+        "totalCount": 2039
+      },
+      {
+        "name": "Trenčiansky kraj",
+        "divisionSlug": "západné-slovensko",
+        "slug": "trenčiansky-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 17,
+        "autoFixableCount": 6,
+        "foreignCount": 11,
+        "safeEditCount": 5,
+        "totalCount": 3111
+      },
+      {
+        "name": "Trnavský kraj",
+        "divisionSlug": "západné-slovensko",
+        "slug": "trnavský-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 17,
+        "autoFixableCount": 1,
+        "foreignCount": 7,
+        "safeEditCount": 0,
+        "totalCount": 2483
+      }
+    ],
+    "Východné Slovensko": [
+      {
+        "name": "Košický kraj",
+        "divisionSlug": "východné-slovensko",
+        "slug": "košický-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 17,
+        "autoFixableCount": 8,
+        "foreignCount": 11,
+        "safeEditCount": 6,
+        "totalCount": 5309
+      },
+      {
+        "name": "Prešovský kraj",
+        "divisionSlug": "východné-slovensko",
+        "slug": "prešovský-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 33,
+        "autoFixableCount": 13,
+        "foreignCount": 6,
+        "safeEditCount": 6,
+        "totalCount": 4431
+      }
+    ],
+    "Bratislavský kraj": [
+      {
+        "name": "Bratislavský kraj",
+        "divisionSlug": "bratislavský-kraj",
+        "slug": "bratislavský-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 39,
+        "autoFixableCount": 9,
+        "foreignCount": 8,
+        "safeEditCount": 7,
+        "totalCount": 4703
+      }
+    ],
+    "Stredné Slovensko": [
+      {
+        "name": "Banskobystrický kraj",
+        "divisionSlug": "stredné-slovensko",
+        "slug": "banskobystrický-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 13,
+        "autoFixableCount": 9,
+        "foreignCount": 7,
+        "safeEditCount": 5,
+        "totalCount": 1997
+      },
+      {
+        "name": "Žilinský kraj",
+        "divisionSlug": "stredné-slovensko",
+        "slug": "žilinský-kraj",
+        "timestamp": "2026-12-31T00:00:00.000Z",
+        "invalidCount": 4,
+        "autoFixableCount": 4,
+        "foreignCount": 10,
+        "safeEditCount": 0,
+        "totalCount": 2596
+      }
+    ]
+  },
+  "invalidCount": 152,
+  "autoFixableCount": 54,
+  "foreignCount": 64,
+  "safeEditCount": 32,
+  "totalCount": 26669,
+  "botEnabled": false
+}
