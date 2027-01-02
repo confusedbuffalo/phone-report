@@ -1,0 +1,51 @@
+{
+  "name": "Ireland",
+  "slug": "ireland",
+  "locale": "en-GB",
+  "timestamp": "2027-01-02T09:00:07.518Z",
+  "groupedDivisionStats": {
+    "Ireland": [
+      {
+        "name": "Connacht",
+        "divisionSlug": "ireland",
+        "slug": "connacht",
+        "timestamp": "2027-01-01T00:00:00.000Z",
+        "invalidCount": 2524,
+        "missingNamesCount": 40,
+        "totalCount": 11945
+      },
+      {
+        "name": "Leinster",
+        "divisionSlug": "ireland",
+        "slug": "leinster",
+        "timestamp": "2027-01-01T00:00:00.000Z",
+        "invalidCount": 9369,
+        "missingNamesCount": 291,
+        "totalCount": 48352
+      },
+      {
+        "name": "Munster",
+        "divisionSlug": "ireland",
+        "slug": "munster",
+        "timestamp": "2027-01-01T00:00:00.000Z",
+        "invalidCount": 3091,
+        "missingNamesCount": 58,
+        "totalCount": 15248
+      },
+      {
+        "name": "Ulster",
+        "divisionSlug": "ireland",
+        "slug": "ulster",
+        "timestamp": "2027-01-01T00:00:00.000Z",
+        "invalidCount": 822,
+        "missingNamesCount": 42,
+        "totalCount": 4484
+      }
+    ]
+  },
+  "invalidCount": 15806,
+  "missingNamesCount": 431,
+  "totalCount": 80029,
+  "autoFixableCount": 0,
+  "safeEditCount": 0
+}
